@@ -1,0 +1,40 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-13 06:52:55,734 [    INFO] Validating 11 files
+2026-12-13 06:53:07,418 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 06:53:07,593 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 06:53:08,045 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 06:53:08,918 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 06:53:09,985 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 06:53:10,226 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 06:53:10,340 [    INFO] [1/11] sub-mouse0001/sub-mouse0001_ses-20250617_cell-mouse0001-iSPN2_desc-abf25617003_icephys.nwb: OK
+2026-12-13 06:53:10,379 [    INFO] [2/11] sub-mouse0001/sub-mouse0001_ses-20250617_cell-mouse0001-dSPN2_desc-abf25617004_icephys.nwb: OK
+2026-12-13 06:53:10,533 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 06:53:11,504 [    INFO] [3/11] sub-mouse0001/sub-mouse0001_ses-20250617_cell-mouse0001-dSPN1_desc-abf25617000_icephys.nwb: OK
+2026-12-13 06:53:12,145 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 06:53:14,021 [    INFO] [4/11] sub-mouse0001/sub-mouse0001_ses-20250617_cell-mouse0001-iSPN1_desc-abf25617001_icephys.nwb: OK
+2026-12-13 06:53:14,171 [    INFO] [5/11] sub-mouse#1/sub-mouse#1_ses-20250325_cell-mouse#1-iSPN1_desc-abf25325000_icephys.nwb: OK
+2026-12-13 06:53:14,619 [    INFO] [6/11] sub-mouse#1/sub-mouse#1_ses-20250325_cell-mouse#1-dSPN1_desc-abf25325002_icephys.nwb: OK
+2026-12-13 06:53:15,510 [    INFO] [7/11] sub-mouse0002/sub-mouse0002_ses-20250612_cell-mouse0002-dSPN1_desc-abf25612000_icephys.nwb: OK
+2026-12-13 06:53:17,442 [    INFO] [8/11] sub-mouse#1/sub-mouse#1_ses-20250325_cell-mouse#1-dSPN2_desc-abf25325007_icephys.nwb: OK
+2026-12-13 06:53:20,696 [    INFO] [9/11] sub-mouse0002/sub-mouse0002_ses-20250612_cell-mouse0002-dSPN2_desc-abf25612003_icephys.nwb: OK
+2026-12-13 06:53:21,242 [    INFO] [10/11] sub-mouse0002/sub-mouse0002_ses-20250612_cell-mouse0002-iSPN1_desc-abf25612001_icephys.nwb: OK
+2026-12-13 06:53:22,762 [    INFO] [11/11] sub-mouse0002/sub-mouse0002_ses-20250612_cell-mouse0002-iSPN2_desc-abf25612002_icephys.nwb: OK
+2026-12-13 06:53:24,119 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 11
+By severity:
+  INFO: 11
+By validator:
+  dandi: 11
+By standard:
+  DANDI-LAYOUT: 11
+2026-12-13 06:53:24,119 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-06.52.53Z-3909.log
+2026-12-13 06:53:24,800 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-06.53.24Z-8177.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
