@@ -3,7 +3,7 @@
 #
 #   What:      dandi validate, streaming (dandi/dandi-cli#1956), of Dandiset 002170 (draft)
 #   Image:     ghcr.io/dandi-validations/dandi-validation:d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1
-#              digest unknown
+#              digest sha256:3b87c44540c2991a6cdd6fd0a8892aaf04e50c08472e59501da95b8b0126c963
 #              (oras://ghcr.io/dandi-validations/dandi-validation:sif-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1 as an Apptainer SIF)
 #              (the same SIF, which git-annex downloads: https://github.com/dandi-validations/dandi-validations/releases/download/sif-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1/dandi-validation_d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1.sif)
 #   Where:     a GitHub Actions runner of https://github.com/dandi-validations/002170,
@@ -27,7 +27,7 @@ CAPSULE="."
 DANDISET_ID="002170"
 CONTAINER_NAME="dandi-validation"
 VERSION_CODE="d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1"
-CONTAINER_DOCKER_URL="docker://ghcr.io/dandi-validations/dandi-validation:d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1"
+CONTAINER_DOCKER_URL="docker://ghcr.io/dandi-validations/dandi-validation@sha256:3b87c44540c2991a6cdd6fd0a8892aaf04e50c08472e59501da95b8b0126c963"
 CONTAINER_SIF_URL="oras://ghcr.io/dandi-validations/dandi-validation:sif-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1"
 # The image goes under code/envs/, which the capsule annexes (see its .gitattributes), and which
 # the BIDS validator does not look into.

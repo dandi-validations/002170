@@ -13,11 +13,11 @@
       "Name": "DANDI Validations: Container",
       "Description": "The dandi-validation image, tagged by its validator version code, run through Apptainer with datalad containers-run.",
       "Version": "d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1",
-      "CodeURL": "ghcr.io/dandi-validations/dandi-validation:d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1",
+      "CodeURL": "ghcr.io/dandi-validations/dandi-validation:d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1@sha256:3b87c44540c2991a6cdd6fd0a8892aaf04e50c08472e59501da95b8b0126c963",
       "Container": {
         "Type": "docker",
         "Tag": "d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1",
-        "URI": "docker://ghcr.io/dandi-validations/dandi-validation:d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1"
+        "URI": "docker://ghcr.io/dandi-validations/dandi-validation@sha256:3b87c44540c2991a6cdd6fd0a8892aaf04e50c08472e59501da95b8b0126c963"
       }
     },
     {
@@ -48,7 +48,7 @@
       "bids-validator-deno": "3.1.1"
     },
     "image": "ghcr.io/dandi-validations/dandi-validation:d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1",
-    "image_digest": null,
+    "image_digest": "sha256:3b87c44540c2991a6cdd6fd0a8892aaf04e50c08472e59501da95b8b0126c963",
     "branch": "d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3",
     "sourcedata": {
       "path": "sourcedata",
@@ -68,6 +68,6 @@
     },
     "codebase": "v0.18.3",
     "codebase_version": "v0.18.3+4880540711b04e8264258ff4d91cd29a2174da9c",
-    "created_at": "2026-12-21T16:01:16+00:00"
+    "created_at": "2026-12-21T20:26:32+00:00"
   }
 }
