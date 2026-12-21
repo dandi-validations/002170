@@ -1,0 +1,129 @@
+INFO:    Downloading oras image
+[INFO] Copying local file /home/runner/.cache/dandi-validations/images/dandi-validation_d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1.sif to /home/runner/work/002170/002170/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/code/envs/dandi-validation/image 
+add(ok): code/envs/dandi-validation/image (file)
+add(ok): .datalad/config (file)
+save(ok): . (dataset)
+action summary:
+  add (ok: 2)
+  save (ok: 1)
+add(ok): code/envs/dandi-validation/image (file)
+add(ok): .datalad/config (file)
+save(ok): . (dataset)
+containers_add(ok): /home/runner/work/002170/002170/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/code/envs/dandi-validation/image (file)
+action summary:
+  add (ok: 2)
+  containers_add (ok: 1)
+  save (ok: 1)
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+INFO:    Cleaning up image...
+2026-12-21T20:26:56+0000 [INFO    ] con-duct: python-dotenv not installed, skipping .env file loading
+2026-12-21T20:26:56+0000 [INFO    ] con-duct: duct 0.23.0 is executing "datalad containers-run --container-name dandi-validation --explicit --message pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3: dandi validate (streaming) of Dandiset 002170 (draft) --input ./code/run.sh --input ./code/run_steps.py --input ./code/pipeline-dandi+validate_desc-default_parameters.json --input ./sourcedata/assets.jsonld --output ./sourcedata/002170 --output ./derivatives bash './code/run.sh' '.' '002170' './code/pipeline-dandi+validate_desc-default_parameters.json' 'https://dandiarchive.s3.amazonaws.com/dandisets/002170/draft/dandiset.yaml?versionId=S.9of6Py7LKF.Cv2jJJO3UF6JNjnXKrm'"...
+2026-12-21T20:26:56+0000 [INFO    ] con-duct: Log files will be written to ./logs/duct_
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+=== dandi-validation image ===
+{
+  "validator_versions": {
+    "dandi": "0.82.0+28.gbec91fa4",
+    "dandischema": "0.14.0",
+    "nwbinspector": "0.7.2",
+    "pynwb": "4.2.0",
+    "hdmf": "6.3.0",
+    "bids-validator-deno": "3.1.1"
+  },
+  "tool_versions": {
+    "datalad": "1.8.0",
+    "datalad-container": "1.2.6",
+    "datalad-fuse": "0.7.0+14.ge480cd8",
+    "remfile": "0.1.15",
+    "con-duct": "0.23.0",
+    "bidsschematools": "1.2.7"
+  },
+  "git": "git version 2.56.0",
+  "git_annex": "10.20260717-g0c917920c80ab1e8cc3d8f5886537708949e1659"
+}
+=== Minting the DataLad dataset of Dandiset 002170 from its S3 manifest ===
+fromkey(ok): /home/runner/work/002170/002170/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/002170/sub-mouse#1/sub-mouse#1_ses-20250325_cell-mouse#1-dSPN1_desc-abf25325002_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002170/002170/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/002170/sub-mouse#1/sub-mouse#1_ses-20250325_cell-mouse#1-dSPN2_desc-abf25325007_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002170/002170/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/002170/sub-mouse#1/sub-mouse#1_ses-20250325_cell-mouse#1-iSPN1_desc-abf25325000_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002170/002170/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/002170/sub-mouse0001/sub-mouse0001_ses-20250617_cell-mouse0001-dSPN1_desc-abf25617000_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002170/002170/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/002170/sub-mouse0001/sub-mouse0001_ses-20250617_cell-mouse0001-dSPN2_desc-abf25617004_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002170/002170/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/002170/sub-mouse0001/sub-mouse0001_ses-20250617_cell-mouse0001-iSPN1_desc-abf25617001_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002170/002170/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/002170/sub-mouse0001/sub-mouse0001_ses-20250617_cell-mouse0001-iSPN2_desc-abf25617003_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002170/002170/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/002170/sub-mouse0002/sub-mouse0002_ses-20250612_cell-mouse0002-dSPN1_desc-abf25612000_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002170/002170/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/002170/sub-mouse0002/sub-mouse0002_ses-20250612_cell-mouse0002-dSPN2_desc-abf25612003_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002170/002170/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/002170/sub-mouse0002/sub-mouse0002_ses-20250612_cell-mouse0002-iSPN1_desc-abf25612001_icephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/002170/002170/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/002170/sub-mouse0002/sub-mouse0002_ses-20250612_cell-mouse0002-iSPN2_desc-abf25612002_icephys.nwb (file) [registered URL]
+action summary:
+  fromkey (ok: 11)
+Registered 11 of 11 files with their S3 URLs (none downloaded).
+=== Validating Dandiset 002170 (--missing-file-content=stream, -J 8) ===
+2026-12-21 20:27:04,582 [    INFO] Validating 11 files
+2026-12-21 20:27:22,573 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-21 20:27:22,801 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-21 20:27:23,149 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-21 20:27:25,680 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-21 20:27:26,031 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-21 20:27:26,052 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-21 20:27:26,407 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-21 20:27:27,810 [    INFO] [1/11] sub-mouse0001/sub-mouse0001_ses-20250617_cell-mouse0001-iSPN2_desc-abf25617003_icephys.nwb: OK
+2026-12-21 20:27:28,432 [    INFO] [2/11] sub-mouse0001/sub-mouse0001_ses-20250617_cell-mouse0001-dSPN2_desc-abf25617004_icephys.nwb: OK
+2026-12-21 20:27:28,859 [    INFO] [3/11] sub-mouse0001/sub-mouse0001_ses-20250617_cell-mouse0001-dSPN1_desc-abf25617000_icephys.nwb: OK
+2026-12-21 20:27:29,376 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-21 20:27:33,066 [    INFO] [4/11] sub-mouse#1/sub-mouse#1_ses-20250325_cell-mouse#1-iSPN1_desc-abf25325000_icephys.nwb: OK
+2026-12-21 20:27:33,709 [    INFO] [5/11] sub-mouse0001/sub-mouse0001_ses-20250617_cell-mouse0001-iSPN1_desc-abf25617001_icephys.nwb: OK
+2026-12-21 20:27:33,954 [    INFO] [6/11] sub-mouse0002/sub-mouse0002_ses-20250612_cell-mouse0002-dSPN2_desc-abf25612003_icephys.nwb: OK
+2026-12-21 20:27:34,282 [    INFO] [7/11] sub-mouse#1/sub-mouse#1_ses-20250325_cell-mouse#1-dSPN1_desc-abf25325002_icephys.nwb: OK
+2026-12-21 20:27:40,186 [    INFO] [8/11] sub-mouse#1/sub-mouse#1_ses-20250325_cell-mouse#1-dSPN2_desc-abf25325007_icephys.nwb: OK
+2026-12-21 20:27:42,533 [    INFO] [9/11] sub-mouse0002/sub-mouse0002_ses-20250612_cell-mouse0002-iSPN1_desc-abf25612001_icephys.nwb: OK
+2026-12-21 20:27:42,813 [    INFO] [10/11] sub-mouse0002/sub-mouse0002_ses-20250612_cell-mouse0002-iSPN2_desc-abf25612002_icephys.nwb: OK
+2026-12-21 20:27:50,416 [    INFO] [11/11] sub-mouse0002/sub-mouse0002_ses-20250612_cell-mouse0002-dSPN1_desc-abf25612000_icephys.nwb: OK
+2026-12-21 20:27:51,596 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 11
+By severity:
+  INFO: 11
+By validator:
+  dandi: 11
+By standard:
+  DANDI-LAYOUT: 11
+2026-12-21 20:27:51,597 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.21-20.27.01Z-4521.log
+dandi validate exited with 0
+=== Summarizing results ===
+2026-12-21 20:27:52,412 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.21-20.27.52Z-8813.log
+=== Writing results ===
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
+run(ok): /home/runner/work/002170/002170/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3 (dataset) [apptainer exec --cleanenv code/envs/dand...]
+add(ok): derivatives/validation.jsonl (file)
+add(ok): derivatives/validation.jsonl.gz (file)
+add(ok): derivatives/validation_summary.txt (file)
+add(ok): sourcedata/002170/dandiset.yaml (file)
+save(ok): . (dataset)
+action summary:
+  add (ok: 4)
+  get (notneeded: 5)
+  run (ok: 1)
+  save (ok: 1)
+2026-12-21T20:27:55+0000 [INFO    ] con-duct: Summary:
+Exit Code: 0
+Command: datalad containers-run --container-name dandi-validation --explicit --message pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3: dandi validate (streaming) of Dandiset 002170 (draft) --input ./code/run.sh --input ./code/run_steps.py --input ./code/pipeline-dandi+validate_desc-default_parameters.json --input ./sourcedata/assets.jsonld --output ./sourcedata/002170 --output ./derivatives bash './code/run.sh' '.' '002170' './code/pipeline-dandi+validate_desc-default_parameters.json' 'https://dandiarchive.s3.amazonaws.com/dandisets/002170/draft/dandiset.yaml?versionId=S.9of6Py7LKF.Cv2jJJO3UF6JNjnXKrm'
+Log files location: ./logs/duct_
+Wall Clock Time: 59.193 sec
+Memory Peak Usage (RSS): 2.2 GB
+Memory Average Usage (RSS): 1.5 GB
+Virtual Memory Peak Usage (VSZ): 1.1 TB
+Virtual Memory Average Usage (VSZ): 83.6 GB
+Memory Peak Percentage: 12.10%
+Memory Average Percentage: 8.54%
+CPU Peak Usage: 477.50%
+Average CPU Usage: 228.70%
+
